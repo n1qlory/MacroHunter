@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36973782/README.md)
 # MacroHunter
 
 A macro checker for Minecraft screenshares. It looks for mouse macros, auto clickers and macro scripts on a Windows PC, and shows where each one was found and when it last ran.
