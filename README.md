@@ -30,12 +30,6 @@ powershell -ExecutionPolicy Bypass -Command "Invoke-Expression (Invoke-RestMetho
 
 **Staff:** this command looks like the fileless scripts you search for in a check. It stays in the clipboard and in PowerShell's memory, so do your clipboard and PowerShell checks first, or note that this one is yours.
 
-### Without the link
-
-Download `MacroHunter.ps1` to your Downloads folder and run this in the same admin window:
-
-```powershell
-powershell -ExecutionPolicy Bypass -File "$env:USERPROFILE\Downloads\MacroHunter.ps1"
 ```
 
 ## What it finds
