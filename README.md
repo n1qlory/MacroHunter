@@ -1,11 +1,9 @@
-[README.md](https://github.com/user-attachments/files/36973602/README.md)
+[README.md](https://github.com/user-attachments/files/36973782/README.md)
 # MacroHunter
 
 A macro checker for Minecraft screenshares. It looks for mouse macros, auto clickers and macro scripts on a Windows PC, and shows where each one was found and when it last ran.
 
-Made by n1qlory. Version 1.2.
-
-> Only use it on a player's PC with their permission, and record the whole check.
+Made by n1qlory.
 
 ## What you need
 
@@ -29,8 +27,6 @@ powershell -ExecutionPolicy Bypass -Command "Invoke-Expression (Invoke-RestMetho
 `Bypass` only applies to this one run. It does not change the PC's settings.
 
 **Staff:** this command looks like the fileless scripts you search for in a check. It stays in the clipboard and in PowerShell's memory, so do your clipboard and PowerShell checks first, or note that this one is yours.
-
-```
 
 ## What it finds
 
@@ -118,6 +114,5 @@ A clean result only means nothing was found in the places it checked.
 | Run this in PowerShell as administrator | Open PowerShell with **Run as administrator** |
 | Use Windows PowerShell, not pwsh | Open **Windows PowerShell**, not PowerShell 7 |
 | 404: Not Found | The link is wrong, or the repository is private or renamed |
-| The file does not exist | Only for the download method. Check the folder and the name. Browsers often save a second copy as `MacroHunter (1).ps1` |
 | Antivirus blocks it | It reads other programs' memory, which antivirus may not like. Do not turn antivirus off on a player's PC |
 | An old version opens | GitHub can take a few minutes to serve a new upload. The version is in the top bar |
